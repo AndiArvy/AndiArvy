@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="40" viewBox="0 -2 96 40" role="img" aria-labelledby="title">
+  <title id="title">Résumé</title>
+  <rect x=".5" y=".5" width="95" height="35" rx="8" fill="#162735" stroke="#607a91"/>
+  <g fill="none" stroke="#9ac7e5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 11h8l4 4v10H12z M20 11v4h4 M15 18h6 M15 21h6"/>
+  </g>
+  <text x="33" y="23" fill="#f4f7fa" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Résumé</text>
+</svg>
