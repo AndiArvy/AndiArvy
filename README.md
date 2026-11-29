@@ -2,90 +2,41 @@
 
 **Electrical engineer focused on embedded systems, robotics, and industrial IoT.**
 
-[**Portfolio · andiarvy.com**](https://andiarvy.com/) · [Résumé](https://andiarvy.com/downloads/andi-abdillah-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/m-andi-abdillah/)
+[**Portfolio · andiarvy.com**](https://andiarvy.com/) · [All projects](https://andiarvy.com/projects/) · [Résumé](https://andiarvy.com/downloads/andi-abdillah-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/m-andi-abdillah/)
 
-I'm an Electrical Engineering graduate from Institut Teknologi Sepuluh Nopember (ITS) and an R&D Engineer Intern at PT Aldzama, where I proposed a PLC architecture for an in-house demolition robot. I also develop custom electronics for clients, from schematics and PCB layouts to C/C++ firmware and hardware testing.
-
-[Selected work](#selected-work) · [Languages and tools](#languages-and-tools) · [GitHub activity](#github-activity)
+I'm an Electrical Engineering graduate from Institut Teknologi Sepuluh Nopember (ITS) and an R&D Engineer Intern working on PLC-based robotics at PT Aldzama. My freelance work covers PCB design, C/C++ firmware, and hardware integration.
 
 ## Selected work
 
-### Autonomous surface vessel · Barunastra ITS
+<p>
+  <a href="https://andiarvy.com/projects/barunastra-autonomous-vessel/"><img src="./assets/projects/barunastra-vessel.webp" width="34%" alt="Barunastra ITS autonomous surface vessel on the water" /></a>
+  <a href="https://andiarvy.com/projects/stm32-library/"><img src="./assets/projects/stm32-library.webp" width="38%" alt="MAX7219 LED matrix preview and STM32 demo code" /></a>
+  <a href="https://andiarvy.com/projects/assistive-camera-system/"><img src="./assets/projects/assistive-indexing.webp" width="24%" alt="AC remote with buttons identified by the Assistive Camera System" /></a>
+</p>
 
-<a href="https://andiarvy.com/projects/barunastra-autonomous-vessel/">
-  <img src="./assets/vessel-system-redesign.png" width="100%" alt="Barunastra ITS autonomous surface vessel and its redesigned onboard electronics" />
-</a>
-
-As Electrical & Programming Division Lead, I initiated the embedded-system redesign and wrote the STM32F411 firmware for battery telemetry, radio input, actuator control, and communication with the onboard computer. The team consolidated the electronics into one enclosure, won the **Autonomy Challenge**, and tied for **2nd in Design Documentation** at RoboBoat 2025. [Vessel case study](https://andiarvy.com/projects/barunastra-autonomous-vessel/) · [Official RoboBoat results](https://roboboat.org/2025/03/10/roboboat-2025-final-standings/)
-
-### Assistive Camera System · ITS thesis
-
-I built a prototype that uses a smartphone camera and spoken directions to help blind users find buttons on unfamiliar AC remotes. I developed the WebRTC browser client, Python server, and vision and speech pipelines using YOLO, a local vision-language model, and Faster-Whisper. [Assistive camera case study](https://andiarvy.com/projects/assistive-camera-system/) · [Source code and evaluation](https://github.com/AndiArvy/asistif-code)
-
-### Smart aquaculture · BRIN
-
-I integrated Arduino and PLC hardware, built a bidirectional Python/MQTT bridge for water-quality monitoring and equipment control, and developed a YOLO11 and SORT pipeline to track tilapia in recorded video. [Aquaculture case study](https://andiarvy.com/projects/smart-aquaculture/)
+- **[Barunastra ITS autonomous vessel](https://andiarvy.com/projects/barunastra-autonomous-vessel/)** · Led the Electrical & Programming Division and wrote the vessel's STM32F411 firmware. The team won the **RoboBoat 2025 Autonomy Challenge** and tied for second in Design Documentation. [Official results](https://roboboat.org/2025/03/10/roboboat-2025-final-standings/)
+- **[STM32 Library Collection](https://andiarvy.com/projects/stm32-library/)** · Maintain **11 standalone C libraries** for sensors, displays, and communication, with integration guides and a MAX7219 demo. [Source code](https://github.com/AndiArvy/STM32-Library)
+- **[Assistive Camera System](https://andiarvy.com/projects/assistive-camera-system/)** · Built an ITS thesis prototype that uses a phone camera and local AI to guide blind users to buttons on unfamiliar AC remotes. [Source code](https://github.com/AndiArvy/asistif-code)
 
 ### More projects
 
-- **Modular STEM Educational Robot** · Designed KiCad carrier boards for Arduino Nano and ESP32 robotics kits. [Educational robotics case study](https://andiarvy.com/projects/modular-education-robot/)
-- **Prometheus** · Led Android and Kotlin Multiplatform development for a Google Gemma Hackathon prototype with BMKG alerts, evacuation maps, and on-device Gemma. [Prometheus case study](https://andiarvy.com/projects/prometheus/) · [Source code](https://github.com/Sirund/Prometheus)
-- **addiDisplay** · Built a Windows virtual display driver and an Android app that turn a phone or tablet into a second screen over USB or local Wi-Fi. [addiDisplay case study](https://andiarvy.com/projects/addidisplay/)
-- **SISBIKO** · Built a React and Supabase dashboard for school attendance, student points, and counseling records. [SISBIKO case study](https://andiarvy.com/projects/sisbiko/)
+- **[BRIN Smart Aquaculture](https://andiarvy.com/projects/smart-aquaculture/)** · Integrated Arduino and PLC hardware, built a Python/MQTT bridge, and developed YOLO11/SORT fish tracking.
+- **[addiDisplay](https://andiarvy.com/projects/addidisplay/)** · Built a Windows virtual display driver and Android app for a second screen over USB or local Wi-Fi.
+- **[Prometheus](https://andiarvy.com/projects/prometheus/)** · Led Android and Kotlin Multiplatform development for BMKG alerts, evacuation maps, and on-device Gemma. [Source code](https://github.com/Sirund/Prometheus)
+- **[Modular STEM Educational Robot](https://andiarvy.com/projects/modular-education-robot/)** · Designed KiCad carrier boards for Arduino Nano and ESP32 robotics kits.
+- **[SISBIKO](https://andiarvy.com/projects/sisbiko/)** · Built a React and Supabase dashboard for school attendance, student points, and counseling.
 
-[Browse all projects](https://andiarvy.com/projects/)
+**Other hardware builds** · RS-232 interface and power PCB, E-Nose food-quality classifier, and the GPS-equipped Coolwheel bicycle prototype. [Project notes](https://andiarvy.com/projects/#additional-projects)
 
 ## Languages and tools
 
-**Embedded systems and electronics**
-
-<p>
-  <img src="./assets/skills/c.svg" width="108" height="40" alt="C" />
-  <img src="./assets/skills/cpp.svg" width="108" height="40" alt="C++" />
-  <img src="./assets/skills/stm32.svg" width="108" height="40" alt="STM32" />
-  <img src="./assets/skills/esp32.svg" width="108" height="40" alt="ESP32" />
-  <img src="./assets/skills/arduino.svg" width="108" height="40" alt="Arduino" />
-  <img src="./assets/skills/kicad.svg" width="108" height="40" alt="KiCad" />
-</p>
-
-Schematic and PCB design, sensor interfacing, motor control, and power distribution.
-
-**Integration and automation**
-
-<p>
-  <img src="./assets/skills/python.svg" width="108" height="40" alt="Python" />
-  <img src="./assets/skills/mqtt.svg" width="108" height="40" alt="MQTT" />
-  <img src="./assets/skills/plc.svg" width="108" height="40" alt="PLC" />
-  <img src="./assets/skills/linux.svg" width="108" height="40" alt="Linux" />
-  <img src="./assets/skills/git.svg" width="108" height="40" alt="Git" />
-</p>
-
-`UART` · `I²C` · `SPI` · `RS-232` · `RS-485` · Ladder logic, hardware–software debugging, and field testing.
-
-**Robotics, computer vision, and edge AI**
-
-<p>
-  <img src="./assets/skills/ros.svg" width="134" height="40" alt="ROS / ROS 2" />
-  <img src="./assets/skills/opencv.svg" width="108" height="40" alt="OpenCV" />
-  <img src="./assets/skills/yolo.svg" width="108" height="40" alt="YOLO" />
-  <img src="./assets/skills/matlab.svg" width="108" height="40" alt="MATLAB" />
-</p>
-
-**Application development**
-
-<p>
-  <img src="./assets/skills/kotlin.svg" width="108" height="40" alt="Kotlin" />
-  <img src="./assets/skills/jetpack-compose.svg" width="174" height="40" alt="Jetpack Compose" />
-  <img src="./assets/skills/webrtc.svg" width="108" height="40" alt="WebRTC" />
-</p>
-
-Android and Kotlin Multiplatform, React with Supabase and PostgreSQL, and Windows development in C++ and C#.
+- **Embedded and automation** · C/C++, STM32, FreeRTOS, ESP32, Arduino, KiCad, PLC, MQTT
+- **Robotics and vision** · Python, ROS/ROS 2, OpenCV, YOLO, MATLAB
+- **Applications and tools** · Kotlin, Jetpack Compose, React, Supabase/PostgreSQL, C#/WPF, WebRTC, Linux, Git
 
 **Spoken languages** · Indonesian (native) · English (professional working proficiency)
 
 ## GitHub activity
-
-The oscilloscope maps weekly activity to a 1–8 Hz waveform. Idle weeks show a small heartbeat. GitHub Actions refreshes the calendar daily.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/AndiArvy/AndiArvy/contribution-assets/contributions.svg#reduced-motion" />
