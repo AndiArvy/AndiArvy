@@ -1,40 +1,39 @@
 # M. Andi Abdillah
 
-**Electrical engineer** focused on embedded systems, robotics, and industrial IoT.
+**Electrical engineer focused on embedded systems, robotics, and industrial IoT.**
 
-I'm an Electrical Engineering graduate from Institut Teknologi Sepuluh Nopember (ITS) and an R&D Engineer Intern at PT Aldzama. I also take on freelance electronics projects from schematic design and C/C++ firmware through hardware integration and testing.
+[**Portfolio · andiarvy.com**](https://andiarvy.com/) · [Résumé](https://andiarvy.com/downloads/andi-abdillah-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/m-andi-abdillah/)
 
-[Selected work](#selected-work) · [Languages and tools](#languages-and-tools) · [GitHub activity](#github-activity) · [LinkedIn](https://www.linkedin.com/in/m-andi-abdillah/)
+I'm an Electrical Engineering graduate from Institut Teknologi Sepuluh Nopember (ITS) and an R&D Engineer Intern at PT Aldzama, where I proposed a PLC architecture for an in-house demolition robot. I also develop custom electronics for clients, from schematics and PCB layouts to C/C++ firmware and hardware testing.
+
+[Selected work](#selected-work) · [Languages and tools](#languages-and-tools) · [GitHub activity](#github-activity)
 
 ## Selected work
 
 ### Autonomous surface vessel · Barunastra ITS
 
-<a href="https://robonation.org/record-breaking-roboboat-2025-showcases-the-future-of-autonomous-maritime-technology/">
-  <img src="./assets/vessel-system-redesign.png" width="100%" alt="Barunastra ITS autonomous surface vessel, STM32 firmware and system redesign" />
+<a href="https://andiarvy.com/projects/barunastra-autonomous-vessel/">
+  <img src="./assets/vessel-system-redesign.png" width="100%" alt="Barunastra ITS autonomous surface vessel and its redesigned onboard electronics" />
 </a>
 
-As Electrical and Programming Division Lead, I proposed a system-wide redesign and rewrote the vessel’s STM32 firmware. I integrated sensor fusion, actuator control, and communication with onboard Linux computers. Our team reduced the board footprint by about **70%** and took **1st place at RoboBoat 2025**. [RoboNation competition results](https://robonation.org/record-breaking-roboboat-2025-showcases-the-future-of-autonomous-maritime-technology/)
+As Electrical & Programming Division Lead, I initiated the embedded-system redesign and wrote the STM32F411 firmware for battery telemetry, radio input, actuator control, and communication with the onboard computer. The team consolidated the electronics into one enclosure, won the **Autonomy Challenge**, and tied for **2nd in Design Documentation** at RoboBoat 2025. [Vessel case study](https://andiarvy.com/projects/barunastra-autonomous-vessel/) · [Official RoboBoat results](https://roboboat.org/2025/03/10/roboboat-2025-final-standings/)
 
-### PLC-controlled demolition robot · PT Aldzama
+### Assistive Camera System · ITS thesis
 
-I proposed a system architecture aimed at lowering the cost of in-house development for a PLC-controlled industrial demolition robot. The project is in early development.
-
-### Adaptive voice guidance · Assistive AI
-
-For my thesis at ITS, I built a local pipeline that uses a smartphone camera and microphone to guide blind users to the right button on an unfamiliar AC remote. The system combines YOLO oriented object detection, local vision-language reasoning, WebRTC, and Faster-Whisper. [Source code and evaluation](https://github.com/AndiArvy/asistif-code)
+I built a prototype that uses a smartphone camera and spoken directions to help blind users find buttons on unfamiliar AC remotes. I developed the WebRTC browser client, Python server, and vision and speech pipelines using YOLO, a local vision-language model, and Faster-Whisper. [Assistive camera case study](https://andiarvy.com/projects/assistive-camera-system/) · [Source code and evaluation](https://github.com/AndiArvy/asistif-code)
 
 ### Smart aquaculture · BRIN
 
-I integrated water-quality sensors and built Python/MQTT bridge workflows for a tilapia farming system. The bridge relays dissolved oxygen, pH, conductivity, temperature, and ammonia readings and handles control commands for aeration, temperature, and feeding.
+I integrated Arduino and PLC hardware, built a bidirectional Python/MQTT bridge for water-quality monitoring and equipment control, and developed a YOLO11 and SORT pipeline to track tilapia in recorded video. [Aquaculture case study](https://andiarvy.com/projects/smart-aquaculture/)
 
-### Educational robotics
+### More projects
 
-I designed two KiCad carrier boards for Arduino Nano and ESP32 learning robots. The two-layer PCBs integrate motor drivers, sensors, displays, and power circuitry for primary and middle school robotics modules.
+- **Modular STEM Educational Robot** · Designed KiCad carrier boards for Arduino Nano and ESP32 robotics kits. [Educational robotics case study](https://andiarvy.com/projects/modular-education-robot/)
+- **Prometheus** · Led Android and Kotlin Multiplatform development for a Google Gemma Hackathon prototype with BMKG alerts, evacuation maps, and on-device Gemma. [Prometheus case study](https://andiarvy.com/projects/prometheus/) · [Source code](https://github.com/Sirund/Prometheus)
+- **addiDisplay** · Built a Windows virtual display driver and an Android app that turn a phone or tablet into a second screen over USB or local Wi-Fi. [addiDisplay case study](https://andiarvy.com/projects/addidisplay/)
+- **SISBIKO** · Built a React and Supabase dashboard for school attendance, student points, and counseling records. [SISBIKO case study](https://andiarvy.com/projects/sisbiko/)
 
-### Prometheus · Google Gemma Hackathon
-
-I led Android development and data architecture for a Kotlin Multiplatform disaster-guidance app that uses Jetpack Compose and on-device Gemma inference.
+[Browse all projects](https://andiarvy.com/projects/)
 
 ## Languages and tools
 
@@ -80,11 +79,13 @@ Schematic and PCB design, sensor interfacing, motor control, and power distribut
   <img src="./assets/skills/webrtc.svg" width="108" height="40" alt="WebRTC" />
 </p>
 
+Android and Kotlin Multiplatform, React with Supabase and PostgreSQL, and Windows development in C++ and C#.
+
 **Spoken languages** · Indonesian (native) · English (professional working proficiency)
 
 ## GitHub activity
 
-The oscilloscope uses 1 Hz as its base frequency. It switches to 2, 4, or 8 Hz above the 55th, 80th, or 94th percentile of active weeks, based on average daily contributions. Idle weeks show a small heartbeat. The calendar refreshes daily through GitHub Actions.
+The oscilloscope maps weekly activity to a 1–8 Hz waveform. Idle weeks show a small heartbeat. GitHub Actions refreshes the calendar daily.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/AndiArvy/AndiArvy/contribution-assets/contributions.svg#reduced-motion" />
