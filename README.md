@@ -1,11 +1,11 @@
-# M. Andi Abdillah - AndiArvy
+# M. Andi Abdillah — AndiArvy
 
 **Electrical engineer focused on embedded systems, robotics, and industrial IoT.**
 
 [![Portfolio at andiarvy.com][badge-portfolio]](https://andiarvy.com/)&nbsp;[![All projects][badge-projects]](https://andiarvy.com/projects/)
 [![Résumé][badge-resume]](https://andiarvy.com/downloads/andi-abdillah-resume.pdf)&nbsp;[![LinkedIn][badge-linkedin]](https://www.linkedin.com/in/m-andi-abdillah/)
 
-I'm M. Andi Abdillah, also known as AndiArvy, an Electrical Engineering graduate from Institut Teknologi Sepuluh Nopember (ITS) and an R&D Engineer Intern working on PLC-based robotics at PT Aldzama. My freelance work covers PCB design, C/C++ firmware, and hardware integration.
+I'm M. Andi Abdillah, also known as [AndiArvy](https://andiarvy.com/), an Electrical Engineering graduate from Institut Teknologi Sepuluh Nopember (ITS) and an R&D Engineer Intern working on PLC-based robotics at PT Aldzama. My freelance work covers PCB design, C/C++ firmware, and hardware integration.
 
 ## Selected work
 
@@ -21,7 +21,7 @@ Led the Electrical & Programming Division and wrote the vessel's STM32F411 firmw
 
 ### STM32 Library Collection
 
-Maintain **11 standalone C libraries** for sensors, displays, and communication, with integration guides and a MAX7219 demo.
+Maintain **11 standalone C libraries** for sensors, displays, and communication, with integration guides and a MAX7219 demo. Start with the [STM32 and MAX7219 LED matrix guide](https://andiarvy.com/guides/stm32-max7219/).
 
 [![STM32 Library Collection case study][badge-case-study]](https://andiarvy.com/projects/stm32-library/)&nbsp;[![STM32 Library Collection source code][badge-code]](https://github.com/AndiArvy/STM32-Library)
 
