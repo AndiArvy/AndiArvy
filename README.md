@@ -1,4 +1,4 @@
-# M. Andi Abdillah — AndiArvy
+# M. Andi Abdillah (AndiArvy)
 
 **Electrical engineer focused on embedded systems, robotics, and industrial IoT.**
 
