@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 402" width="1320" height="402" role="img" aria-labelledby="title">
+  <title id="title">STM32 LIBRARY · Embedded C libraries</title>
+  <defs>
+    <radialGradient id="back" cx=".62" cy=".45" r=".78">
+      <stop stop-color="#254957"/><stop offset="1" stop-color="#0e1d29"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.3" fill="#bbe1de" opacity=".2"/>
+    </pattern>
+  </defs>
+  <rect width="1320" height="402" fill="#0e1922"/>
+  <rect x="568" width="752" height="402" fill="url(#back)"/>
+  <rect x="568" width="752" height="402" fill="url(#dots)"/>
+  <path d="M50 72H86" stroke="#ffd278" stroke-width="5"/>
+  <g font-family="Consolas,monospace">
+    <text x="100" y="79" font-weight="bold" fill="#ffd278" font-size="24">STM32 LIBRARY</text>
+    <text x="50" y="335" fill="#aec4d0" font-size="20">11 LIBRARIES  /  MAX7219 DEMO</text>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif" font-size="76" font-weight="700" fill="#f4f7fa">
+    <text x="47" y="189">Embedded</text>
+    <text x="47" y="271">C libraries</text>
+  </g>
+  <defs>
+    <pattern id="leds" width="18" height="18" y="-9" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="6.6" fill="#293942"/>
+    </pattern>
+    <filter id="light" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <g id="letters" transform="translate(0 9)">
+      <circle cx="45" cy="27" r="6.6"/><circle cx="63" cy="27" r="6.6"/><circle cx="81" cy="27" r="6.6"/><circle cx="99" cy="27" r="6.6"/>
+      <circle cx="45" cy="45" r="6.6"/>
+      <circle cx="45" cy="63" r="6.6"/><circle cx="63" cy="63" r="6.6"/><circle cx="81" cy="63" r="6.6"/><circle cx="99" cy="63" r="6.6"/>
+      <circle cx="99" cy="81" r="6.6"/>
+      <circle cx="45" cy="99" r="6.6"/><circle cx="63" cy="99" r="6.6"/><circle cx="81" cy="99" r="6.6"/><circle cx="99" cy="99" r="6.6"/>
+      <circle cx="153" cy="27" r="6.6"/><circle cx="171" cy="27" r="6.6"/><circle cx="189" cy="27" r="6.6"/><circle cx="207" cy="27" r="6.6"/><circle cx="225" cy="27" r="6.6"/>
+      <circle cx="189" cy="45" r="6.6"/>
+      <circle cx="189" cy="63" r="6.6"/>
+      <circle cx="189" cy="81" r="6.6"/>
+      <circle cx="189" cy="99" r="6.6"/>
+      <circle cx="279" cy="27" r="6.6"/><circle cx="351" cy="27" r="6.6"/>
+      <circle cx="279" cy="45" r="6.6"/><circle cx="297" cy="45" r="6.6"/><circle cx="333" cy="45" r="6.6"/><circle cx="351" cy="45" r="6.6"/>
+      <circle cx="279" cy="63" r="6.6"/><circle cx="315" cy="63" r="6.6"/><circle cx="351" cy="63" r="6.6"/>
+      <circle cx="279" cy="81" r="6.6"/><circle cx="351" cy="81" r="6.6"/>
+      <circle cx="279" cy="99" r="6.6"/><circle cx="351" cy="99" r="6.6"/>
+      <circle cx="405" cy="27" r="6.6"/><circle cx="423" cy="27" r="6.6"/><circle cx="441" cy="27" r="6.6"/><circle cx="459" cy="27" r="6.6"/>
+      <circle cx="459" cy="45" r="6.6"/>
+      <circle cx="423" cy="63" r="6.6"/><circle cx="441" cy="63" r="6.6"/><circle cx="459" cy="63" r="6.6"/>
+      <circle cx="459" cy="81" r="6.6"/>
+      <circle cx="405" cy="99" r="6.6"/><circle cx="423" cy="99" r="6.6"/><circle cx="441" cy="99" r="6.6"/><circle cx="459" cy="99" r="6.6"/>
+      <circle cx="513" cy="27" r="6.6"/><circle cx="531" cy="27" r="6.6"/><circle cx="549" cy="27" r="6.6"/><circle cx="567" cy="27" r="6.6"/>
+      <circle cx="567" cy="45" r="6.6"/>
+      <circle cx="513" cy="63" r="6.6"/><circle cx="531" cy="63" r="6.6"/><circle cx="549" cy="63" r="6.6"/><circle cx="567" cy="63" r="6.6"/>
+      <circle cx="513" cy="81" r="6.6"/>
+      <circle cx="513" cy="99" r="6.6"/><circle cx="531" cy="99" r="6.6"/><circle cx="549" cy="99" r="6.6"/><circle cx="567" cy="99" r="6.6"/>
+    </g>
+  </defs>
+  <style>
+    @keyframes dim {from {opacity:.26} to {opacity:.66}}
+    @media (prefers-reduced-motion:no-preference) {.glow {animation:dim 2.6s ease-in-out infinite alternate}}
+  </style>
+  <g transform="translate(636 131)">
+    <rect x="-19" y="-24" width="650" height="195" rx="14" fill="#07121a"/>
+    <rect x="-19" y="-30" width="650" height="195" rx="14" fill="#174047" stroke="#49858a" stroke-width="2"/>
+    <path d="M8 -17H145L155 -7H275L285 -17H583M12 146H185L193 154H295L303 146H588" stroke="#437479" stroke-width="3" fill="none"/>
+    <g fill="#081017" stroke="#ebc57a" stroke-width="4">
+      <circle cx="-6" cy="-17" r="5"/><circle cx="618" cy="-17" r="5"/>
+      <circle cx="-6" cy="151" r="5"/><circle cx="618" cy="151" r="5"/>
+    </g>
+    <rect x="-5" y="-13" width="622" height="152" rx="5" fill="#081118" stroke="#40606a" stroke-width="2"/>
+    <rect width="576" height="144" x="18" y="-9" fill="url(#leds)"/>
+    <use href="#letters" fill="#ff9a36" filter="url(#light)" opacity=".5" class="glow"/>
+    <use href="#letters" fill="#ffd282"/>
+  </g>
+  <path d="M595 47V28H614M1271 28H1290V47M595 355V374H614M1271 374H1290V355" fill="none" stroke="#ffda93" stroke-width="2"/>
+  <rect x="1" y="1" width="1318" height="400" fill="none" stroke="#465865" stroke-width="2"/>
+</svg>

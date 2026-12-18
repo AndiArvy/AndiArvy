@@ -7,7 +7,7 @@ from urllib.request import Request, urlopen
 
 
 WIDTH = 1000
-HEIGHT = 426
+HEIGHT = 500
 SCOPE_LEFT = 39
 SCOPE_RIGHT = WIDTH - SCOPE_LEFT
 SCOPE_TOP = 246
@@ -24,9 +24,9 @@ READOUT_Y = 228
 READOUT_ROW = 24
 PALETTE = {
     "NONE": "#21323d",
-    "FIRST_QUARTILE": "#3c6359",
-    "SECOND_QUARTILE": "#679479",
-    "THIRD_QUARTILE": "#abd3a2",
+    "FIRST_QUARTILE": "#225767",
+    "SECOND_QUARTILE": "#338e99",
+    "THIRD_QUARTILE": "#72dbd6",
     "FOURTH_QUARTILE": "#ffd278",
 }
 QUERY = """
@@ -209,6 +209,16 @@ def calendar_graph(weeks):
 {render_waveform(samples, first, latest, timing)}"""
 
 
+def activity_summary(weeks):
+    counts = [
+        [day["contributionCount"] for day in week["contributionDays"]]
+        for week in weeks
+    ]
+    active = sum(count > 0 for week in counts for count in week)
+    peak = max(map(sum, counts), default=0)
+    return active, peak
+
+
 def render(calendar=None):
     if calendar is None:
         status = "Awaiting the first GitHub Actions run"
@@ -218,8 +228,21 @@ def render(calendar=None):
         weeks = calendar["weeks"]
 
     graph = calendar_graph(weeks) if weeks else ''
+    summary = ""
     description = status
     if weeks:
+        active, peak = activity_summary(weeks)
+        description += f'. Active days: {active}. Peak weekly contributions: {peak:,}'
+        stats = [
+            ("CONTRIBUTIONS", calendar["totalContributions"]),
+            ("ACTIVE DAYS", active),
+            ("PEAK WEEK", peak),
+        ]
+        summary = "\n".join(
+            f'<text class="metric" x="{x}" y="439">{label}</text>'
+            f'<text class="value" x="{x}" y="477">{value:,}</text>'
+            for x, (label, value) in zip((193, 500, 807), stats)
+        )
         description += '. The scrolling sine wave follows the contribution calendar, with a small sinusoidal heartbeat during idle weeks.'
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" id="reduced-motion" width="{WIDTH}" height="{HEIGHT}" viewBox="0 0 {WIDTH} {HEIGHT}" role="img" aria-labelledby="title status">
@@ -243,12 +266,14 @@ def render(calendar=None):
   .month {{ fill: #a8c1cc; font: 14px ui-monospace, monospace; }}
   .panel-title {{ fill: #f4f7fa; font: 600 17px system-ui, sans-serif; }}
   .readout {{ fill: #ffda93; font: 16px ui-monospace, monospace; }}
+  .metric {{ fill: #a8c1cc; font: bold 16px ui-monospace, monospace; letter-spacing: 1.5px; }}
+  .value {{ fill: #ffd278; font: bold 32px ui-monospace, monospace; }}
   .axis {{ fill: #a8c1cc; font: 14px ui-monospace, monospace; }}
   .baseline {{ fill: none; stroke: #314953; }}
   .scan-week {{ fill: #ffd278; fill-opacity: .09; stroke: #ffd278; stroke-opacity: .65; }}
   .wave-line, .wave-glow {{ fill: none; stroke-linecap: round; stroke-linejoin: round; }}
-  .wave-line {{ stroke: #d7eef5; stroke-width: 2.4; }}
-  .wave-glow {{ stroke: #a1d0e1; stroke-opacity: .20; stroke-width: 6; }}
+  .wave-line {{ stroke: #70e2e0; stroke-width: 2.4; }}
+  .wave-glow {{ stroke: #4dd6de; stroke-opacity: .20; stroke-width: 6; }}
   .still {{ display: none; }}
   #reduced-motion:target .motion {{ display: none; }}
   #reduced-motion:target .still {{ display: inline; }}
@@ -257,18 +282,20 @@ def render(calendar=None):
     .still {{ display: inline; }}
   }}
 </style>
-<rect x=".5" y=".5" width="999" height="{HEIGHT - 1}" rx="12" fill="#101b24" stroke="#526371"/>
+<rect x=".5" y=".5" width="999" height="{HEIGHT - 1}" rx="12" fill="#0e1922" stroke="#526371"/>
 <circle cx="43" cy="35" r="4" fill="#ffd278"/>
-<text class="title" x="59" y="44">Contribution trace</text>
-<text class="status" x="960" y="43" text-anchor="end">{status}</text>
+<text class="title" x="59" y="44">Contribution analyzer</text>
+<text class="status" x="960" y="43" text-anchor="end">{'PAST YEAR' if weeks else status}</text>
 <path class="baseline" d="M39 58H961"/>
-<text class="panel-title" x="39" y="{READOUT_Y}">Activity waveform</text>
+<text class="panel-title" x="39" y="{READOUT_Y}">CH 1 · Activity waveform</text>
 <rect x="{SCOPE_LEFT}" y="{SCOPE_TOP}" width="{SCOPE_RIGHT - SCOPE_LEFT}" height="{SCOPE_HEIGHT}" rx="4" fill="#13212a" stroke="#4a636e"/>
 <rect x="{SCOPE_LEFT}" y="{SCOPE_TOP}" width="{SCOPE_RIGHT - SCOPE_LEFT}" height="{SCOPE_HEIGHT}" rx="4" fill="url(#grid)"/>
 <path class="baseline" stroke-dasharray="3 4" d="M{SCOPE_LEFT} {SCOPE_CENTER}H{SCOPE_RIGHT}"/>
 {graph}
 <text class="axis" x="22" y="315.5" text-anchor="middle" transform="rotate(-90 22 315.5)">Relative amplitude</text>
 <text class="axis" x="961" y="406" text-anchor="end">Time →</text>
+<path class="baseline" d="M39 413H961M346 427V478M654 427V478"/>
+<g text-anchor="middle">{summary}</g>
 </svg>
 """
 

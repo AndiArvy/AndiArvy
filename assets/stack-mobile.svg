@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="580" viewBox="0 0 600 580" role="img" aria-labelledby="title">
+  <title id="title">Engineering stack, from PCB design and firmware to robotics and applications</title>
+  <style>
+    text {font-family:"Segoe UI",Arial,sans-serif;fill:#c6d9e2;font-size:26px}
+    .label {font-weight:bold;font-size:29px;fill:#f4f7fa}
+    .protocol {font: bold 22px Consolas,monospace;fill:#ffda93}
+    .signal {stroke:#78e5e3;stroke-dasharray:18 320;stroke-width:4}
+    @media (prefers-reduced-motion:no-preference) {.signal {animation:move 5s linear infinite}}
+    @keyframes move {to {stroke-dashoffset:-338}}
+  </style>
+  <rect x="1" y="1" width="598" height="578" rx="14" fill="#0e1922" stroke="#465865" stroke-width="2"/>
+  <defs>
+    <path id="bus" d="M150 207V373M450 207V373"/>
+    <rect id="node" width="260" height="182" x="-130" y="-50" fill="#142632" stroke="#395461" stroke-width="2" rx="12"/>
+  </defs>
+  <g fill="none" stroke="#416f7a" stroke-width="4">
+    <use href="#bus"/><use href="#bus" class="signal"/>
+  </g>
+  <g text-anchor="middle">
+    <g transform="translate(150 78)">
+      <use href="#node"/>
+      <g transform="translate(-152 -72)" fill="none" stroke="#69d5d8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M126 68L152 54L178 68L152 82ZM126 78L152 92L178 78"/>
+      </g>
+      <text y="59" class="label">Hardware</text>
+      <text y="100">KiCad · PLC</text>
+    </g>
+    <g transform="translate(450 78)">
+      <use href="#node"/>
+      <g transform="translate(-417 -72)" fill="none" stroke="#69d5d8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M399 54H435V90H399ZM410 48V54M424 48V54M410 90V96M424 90V96M393 65H399M393 79H399M435 65H441M435 79H441M411 66H423V78H411Z"/>
+      </g>
+      <text y="59" class="label">Firmware</text>
+      <text y="100">STM32 · C/C++</text>
+    </g>
+    <g transform="translate(150 420)">
+      <use href="#node"/>
+      <g transform="translate(-683 -72)" fill="none" stroke="#69d5d8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M655 72Q683 39 711 72Q683 105 655 72Z"/><circle cx="683" cy="72" r="9"/>
+      </g>
+      <text y="59" class="label">Robotics</text>
+      <text y="100">ROS 2 · OpenCV</text>
+    </g>
+    <g transform="translate(450 420)">
+      <use href="#node"/>
+      <g transform="translate(-948 -72)" fill="none" stroke="#69d5d8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M924 53H972V88H924ZM940 95H956M934 64L941 70L934 76M947 77H956"/>
+      </g>
+      <text y="59" class="label">Applications</text>
+      <text y="100">Kotlin · C#</text>
+    </g>
+    <rect x="20" y="253" width="560" height="74" rx="12" fill="#202c31" stroke="#b29562" stroke-width="2"/>
+    <text x="300" y="298" class="protocol">UART · SPI · I²C · CAN · UDP · MQTT</text>
+  </g>
+</svg>
