@@ -74,6 +74,12 @@ I work on PLC-based robotics as an R&D Engineer Intern at PT Aldzama. My freelan
   <img src="https://raw.githubusercontent.com/AndiArvy/AndiArvy/contribution-assets/contributions.svg" width="100%" alt="Contribution calendar, weekly activity waveform, active days, and peak weekly contribution count over the past year." />
 </picture>
 
+## Support my work
+
+If my projects or guides have helped you, you can support their continued development through GitHub Sponsors or Ko-fi.
+
+[![Sponsor AndiArvy on GitHub][badge-sponsors]](https://github.com/sponsors/AndiArvy)&nbsp;[![Support AndiArvy on Ko-fi][badge-ko-fi]](https://ko-fi.com/andiarvy)
+
 [badge-portfolio]: ./assets/links/portfolio.svg
 [badge-projects]: ./assets/links/projects.svg
 [badge-resume]: ./assets/links/resume.svg
@@ -81,3 +87,5 @@ I work on PLC-based robotics as an R&D Engineer Intern at PT Aldzama. My freelan
 [badge-case-study]: ./assets/links/case-study.svg
 [badge-code]: ./assets/links/source-code.svg
 [badge-results]: ./assets/links/results.svg
+[badge-sponsors]: ./assets/links/sponsors.svg
+[badge-ko-fi]: ./assets/links/ko-fi.svg
